@@ -1,0 +1,12 @@
+/target
+**/target
+Cargo.lock
+result
+result-*
+*.bin
+*.elf
+*.hex
+*.exe
+*.dll
+*.rar
+*.zip

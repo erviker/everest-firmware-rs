@@ -1,0 +1,11 @@
+[package]
+name = "everest-fw-tool"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Offline read-only firmware bundle inspector, unscrambler, and SPI flash map viewer"
+
+[dependencies]
+everest-protocol = { path = "../../crates/everest-protocol" }

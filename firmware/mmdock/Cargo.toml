@@ -1,0 +1,14 @@
+[package]
+name = "everest-mmdock-fw"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Jørgen Erviksæter"]
+description = "Bare metal Rust firmware skeleton for the Mountain Everest Max Media Dock (HT32F52352)"
+
+[dependencies]
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+panic-halt = "1.0"
+everest-protocol = { path = "../../crates/everest-protocol" }
+everest-hal = { path = "../../crates/everest-hal" }

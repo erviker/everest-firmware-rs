@@ -1,0 +1,12 @@
+[package]
+name = "everest-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "no_std protocol, container, inter-MCU SPI, and SPI flash map definitions for Mountain Everest Max"
+
+[features]
+default = []
+std = []
